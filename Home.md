@@ -1,0 +1,14 @@
+ctrl+A=satır başına götürür.
+ctrl+E=satır sonuna götürür.
+ctrl+B=bir karakter geri gider.
+ctrl+F=bir karakter ileri gider.
+alt+B=imleç bir kelime geri gider.
+alt+F=imleç kelime ileri gider.
+ctrl+L=ekranı temizler ve imleç en üst satıra çıkar.(clear komutu ile aynı.)
+ctrl+U=imlecin solundaki herşey silinir.
+ctrl+K=imlecin sağındaki herşey silinir.
+ctrl+C=komutu keser.
+ctrl+D=terminali sonlandırır.
+tab=otomatik tamamlama sağlar.
+ctrl+H=backspace tuşu gibi sola doğru karakterleri siler.
+ctrl+R# ## =daha önce kullanılan komutlar arasında arama ve yeniden o komutu kullanma gibi işlemleri yapmamızı sağlar.
